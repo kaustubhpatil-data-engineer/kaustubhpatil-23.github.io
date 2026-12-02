@@ -11,7 +11,7 @@ This is the public GitHub Pages portfolio for Kaustubh Sanjay Patil.
 - `architecture.svg` — vector summary recreated from the supplied platform architecture diagram
 
 ## GitHub Pages
-Repository: `kaustubhpatil-23/kaustubh.github.io`
+Repository: `kaustubhpatil-data-engineer/resume-portfolio`
 Branch: `main`, folder: `/(root)`
 
 In Settings → Pages, set Build and deployment to Deploy from a branch, select `main` and `/(root)`, then Save.
