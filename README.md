@@ -6,8 +6,8 @@ This is the public GitHub Pages portfolio for Kaustubh Sanjay Patil.
 - `index.html` — portfolio homepage
 - `styles.css` — responsive light theme with a soft slate background and azure accents
 - `script.js` — interactive Batch, Streaming, MDM and Reverse ETL explorer
+- `resume.pdf` — canonical PDF download linked from the portfolio navigation
 - `resume.html` — printer-friendly resume page (use Print / Save as PDF)
-- `resume.pdf` — upload the original resume PDF here if you want a direct PDF download
 - `architecture.svg` — vector summary recreated from the supplied platform architecture diagram
 
 ## GitHub Pages
