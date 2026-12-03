@@ -23,7 +23,43 @@
 <article><div class="skill-card-top"><i>06</i><svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="24" cy="25" r="3"/><circle cx="8" cy="25" r="3"/><path d="M8 10v12M11 7h5a5 5 0 0 1 5 5v8a5 5 0 0 0 3 5"/></svg></div><h3>DevOps & CI/CD</h3><p>Jenkins · Bitbucket · Git · Gerrit · OpenShift · YuniKorn</p></article>
 <article><div class="skill-card-top"><i>07</i><svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8c0 7-4.6 11.5-11 14-6.4-2.5-11-7-11-14V7l11-4Z"/><path d="m11 16 3.5 3.5L21 13"/></svg></div><h3>Governance & Security</h3><p>DataHub · Ranger · Vault</p></article>
 <article><div class="skill-card-top"><i>08</i><svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V5M5 27h23M10 23v-7h5v7M18 23V9h5v14"/></svg></div><h3>Analytics & Developer Tools</h3><p>Beeline · Trino · Metabase · JupyterHub · PuTTY</p></article></div></section>
-<section class="section wrap" id="experience"><div class="section-title"><h2>Where I've made<br><em>an impact.</em></h2></div><div class="timeline">
+<section class="section wrap" id="projects">
+<div class="section-title"><h2>Featured <em>projects.</em></h2><p>Selected data-engineering work across automation, streaming, reverse ETL, and validation.</p></div>
+<div class="project-grid">
+<article class="project-card">
+<img src="assets/project-etl-automation.jpg" alt="Illustration of Python ETL automation and data processing" loading="lazy" decoding="async">
+<div class="project-card-content"><p class="project-type">Batch pipelines · Automation</p><h3>Python ETL Automation Framework</h3>
+<div class="project-detail"><strong>Problem</strong><p>Manual checks for Batch Ingestion and Exporter pipelines took repeated effort.</p></div>
+<div class="project-detail"><strong>Implementation</strong><p>Developed a PySpark validation framework with source-to-target reconciliation, schema checks, and data-quality checks.</p></div>
+<div class="project-detail"><strong>Outcome</strong><p>Reduced manual testing effort by 60%.</p></div>
+<div class="project-tags" aria-label="Technologies used"><span>Python</span><span>PySpark</span><span>SQL</span><span>Hive</span></div></div>
+</article>
+<article class="project-card">
+<img src="assets/project-kafka-validation.jpg" alt="Kafka streaming pipeline with validation checkpoints" loading="lazy" decoding="async">
+<div class="project-card-content"><p class="project-type">Streaming · Validation</p><h3>Kafka Streaming Pipeline Validation</h3>
+<div class="project-detail"><strong>Problem</strong><p>Streaming data needs reliable checks from Kafka ingestion through downstream writes.</p></div>
+<div class="project-detail"><strong>Implementation</strong><p>Validated end-to-end workflows, including transformations, schema and data-quality checks, and target data reconciliation.</p></div>
+<div class="project-detail"><strong>Outcome</strong><p>Completed end-to-end, integration, and regression testing across streaming workflows.</p></div>
+<div class="project-tags" aria-label="Technologies used"><span>Kafka</span><span>PySpark</span><span>SQL</span><span>Airflow</span><span>Iceberg</span></div></div>
+</article>
+<article class="project-card">
+<img src="assets/project-reverse-etl.jpg" alt="Reverse ETL flow delivering curated data to downstream applications" loading="lazy" decoding="async">
+<div class="project-card-content"><p class="project-type">Data activation · Reverse ETL</p><h3>Reverse ETL Pipeline Implementation</h3>
+<div class="project-detail"><strong>Problem</strong><p>Curated lakehouse data needs accurate delivery to operational systems and consumers.</p></div>
+<div class="project-detail"><strong>Implementation</strong><p>Developed and validated Reverse ETL workflows using SQL and PySpark transformations over curated Hive, Hudi, and Iceberg data.</p></div>
+<div class="project-detail"><strong>Outcome</strong><p>Validated delivery paths to operational and downstream targets.</p></div>
+<div class="project-tags" aria-label="Technologies used"><span>PySpark</span><span>SQL</span><span>Hive</span><span>Hudi</span><span>Iceberg</span><span>Oracle</span><span>Kafka</span></div></div>
+</article>
+<article class="project-card">
+<img src="assets/project-data-validation.jpg" alt="Source and target data reconciliation with validation results" loading="lazy" decoding="async">
+<div class="project-card-content"><p class="project-type">ETL quality · Reconciliation</p><h3>Cross-system Data Reconciliation</h3>
+<div class="project-detail"><strong>Problem</strong><p>Data differences between Hive and MariaDB needed to be found during pipeline testing.</p></div>
+<div class="project-detail"><strong>Implementation</strong><p>Performed end-to-end ETL testing, reconciled data across both systems, investigated discrepancies, and optimized SQL and PySpark jobs.</p></div>
+<div class="project-detail"><strong>Outcome</strong><p>Surfaced data discrepancies for investigation during end-to-end validation.</p></div>
+<div class="project-tags" aria-label="Technologies used"><span>SQL</span><span>PySpark</span><span>Hive</span><span>MariaDB</span></div></div>
+</article>
+</div>
+</section><section class="section wrap" id="experience"><div class="section-title"><h2>Where I've made<br><em>an impact.</em></h2></div><div class="timeline">
 <article class="job"><div class="job-date">SEPT 2025 — PRESENT</div><div><div class="job-heading"><h3>DG Liger Technologies</h3><span>Client: Airtel · Big Data Engineer</span></div><p class="job-summary">End-to-end data engineering, ETL validation, automation and platform operations across a broad data ecosystem.</p><h4>Data engineering & ETL</h4><ul><li>Developed and validated end-to-end ETL pipelines across Batch, Streaming, MDM and Reverse ETL workflows.</li><li>Worked with Oracle, PostgreSQL, Amazon S3, Kafka and SFTP sources; Hive, Hudi, Iceberg, S3, Kafka, Aerospike and HDFS targets.</li><li>Enhanced pipeline configurations using YAML/CONF, SQL and PySpark; developed and validated DBT models for Hive datasets.</li></ul><h4>Testing, automation & operations</h4><ul><li>Performed functional, integration, regression and end-to-end testing, including source-to-target reconciliation, schema and data-quality checks.</li><li>Developed a PySpark-based automation framework for Batch Ingestion and Exporter pipeline validation, reducing manual testing effort by 60%.</li><li>Monitored Airflow DAGs; investigated application and OpenShift logs; troubleshot Spark resource issues using YuniKorn.</li><li>Used Jenkins and Bitbucket for CI/CD; worked with DataHub, Ranger and Vault for metadata, access and security activities.</li></ul><div class="chips"><span>PySpark</span><span>Airflow</span><span>Kafka</span><span>Iceberg</span><span>Hudi</span><span>DBT</span><span>OpenShift</span></div></div></article>
 <article class="job"><div class="job-date">JULY 2024 — SEPT 2025</div><div><div class="job-heading"><h3>Infinite Computer Solutions</h3><span>Client: Nokia · R&D Big Data Engineer</span></div><p class="job-summary">Big data development and ETL engineering for large-scale data processing and analytics.</p><ul><li>Designed, developed and optimized SQL queries for retrieval, transformation and aggregation.</li><li>Developed and deployed ETL pipelines using SQL, PySpark and Hadoop; built PySpark frameworks for distributed processing.</li><li>Performed end-to-end pipeline testing and reconciled data across Hive and MariaDB.</li><li>Used Git and Gerrit for source control and code reviews; tracked issues in Jira and optimized SQL/PySpark jobs.</li></ul><div class="chips"><span>SQL</span><span>PySpark</span><span>Hadoop</span><span>Hive</span><span>MariaDB</span><span>Gerrit</span></div></div></article>
 <article class="job"><div class="job-date">DEC 2021 — JULY 2024</div><div><div class="job-heading"><h3>Cognizant Technology Solutions</h3><span>Clients: Mastercard, RBS · Big Data Engineer</span></div><p class="job-summary">Enterprise data processing, Hadoop ecosystem development, automation and production support.</p><ul><li>Developed SQL, PL/SQL and data processing workflows using Hadoop, Hive, HDFS, Spark and AWS S3.</li><li>Worked with MongoDB aggregation and Oracle database solutions; developed procedures, functions, packages and triggers.</li><li>Built Shell, Java and automation scripts; reduced manual testing effort by 40% and testing time by 50% through automation.</li><li>Worked with Cloudera Enterprise on AWS, HDFS, YARN, Hive, Pig and StreamSets; performed RCA and troubleshooting.</li></ul><div class="chips"><span>Hadoop</span><span>Spark</span><span>Hive</span><span>AWS</span><span>Oracle</span><span>MongoDB</span></div></div></article></div></section>
